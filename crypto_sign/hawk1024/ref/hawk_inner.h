@@ -1,1 +1,0 @@
-../../hawk256/ref/hawk_inner.h

@@ -1,1 +1,0 @@
-../../mqom_cat1_gf251_fast/ref/sign-mpcith-hypercube.c

@@ -1,1 +1,0 @@
-../../mqom_cat3_gf251_fast/ref/precomputed.c
